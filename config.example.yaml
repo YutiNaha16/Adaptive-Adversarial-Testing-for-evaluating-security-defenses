@@ -1,0 +1,6 @@
+# AATF experiment configuration
+episodes: 200
+seed: 2024
+output_dir: runs
+detector_thresholds:
+  anomaly: 0.5
